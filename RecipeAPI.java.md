@@ -1,0 +1,1 @@
+This is the class that calls the Spoonacular API and stores the returned data into a HashMap with each Recipe's unique ID as key and the Recipe data object as value.
